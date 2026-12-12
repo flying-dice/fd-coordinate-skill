@@ -14,7 +14,7 @@ Constraints: commit as <identity> with <attribution lines>. <Do not push.> <No p
 
 Bar: report only high-value findings (correctness, security, missing acceptance checks); skip style and taste. See fd-review.
 
-Verify: run <exact commands>. Done means they pass and you paste the tail of the output. Before any push, run locally every step CI will run for the change (on Windows: Linux jobs and containers in WSL 2, Windows jobs on the host), push once, and list what could not run and why. If CI fails, reproduce it locally before fixing; never debug by pushing.
+Verify: run <exact commands>. Done means they pass and you paste the tail of the output. Before any push, run locally every step CI will run for the change (on Windows: Linux jobs and containers in WSL 2, Windows jobs on the host), push once, and list what could not run and why. If CI fails, reproduce it locally before fixing; never debug by pushing. Independent review before the push: at most two rounds, only P0 and P1 block, and other findings go in the report as follow-ups.
 
 Write full findings to <file path>.
 
